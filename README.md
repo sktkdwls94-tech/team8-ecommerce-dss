@@ -20,22 +20,36 @@ GitHub과 코딩이 처음인 분도 바로 따라 할 수 있도록 쉽게 정�
 
 ---
 
-## 📁 2. 폴더 구조
+## 📁 2. 폴더 및 파일 구조
 
-처음에는 본인 폴더 안에서만 작업하면 서로 파일이 겹치지 않습니다.
+GitHub 화면에 보이는 모든 폴더와 파일의 역할입니다.  
+처음에는 본인 폴더(`experiments/본인폴더`) 안에서만 작업하면 서로 파일이 겹치지 않습니다.
 
-| 폴더 | 용도 | 담당 |
+| 폴더 / 파일 | 쉬운 설명 | 실무 용도 / 비고 |
 | :--- | :--- | :--- |
-| `experiments/01_sangjin` | 개인 실험·분석 폴더 | 나상진 |
-| `experiments/02_wonjun` | 개인 실험·분석 폴더 | 조원준 |
-| `experiments/03_yumin` | 개인 실험·분석 폴더 | 이유민 |
-| `experiments/04_yoonjung` | 개인 실험·분석 폴더 | 최윤정 |
-| `experiments/05_jisu` | 개인 실험·분석 폴더 | 이지수 |
-| `experiments/06_seulgi` | 개인 실험·분석 폴더 | 이슬기 |
-| `common/` | 6명이 같이 쓰는 공통 코드 | 공용 (수정 전 이슈 공유) |
-| `app_pages/` | 확정된 웹 화면 파일 | 통합 단계에서 사용 |
-| `data/raw/` | 원본 데이터 저장소 | GitHub에 자동으로 올라가지 않음 |
-| `data/sample/` | 테스트용 작은 샘플 데이터 | 필요 시 공용 사용 |
+| `.github/` | 이슈·PR 작성 시 자동으로 뜨는 양식 모음 | `ISSUE_TEMPLATE/`(이슈 양식), `pull_request_template.md`(PR 양식) |
+| `.streamlit/` | 웹 화면 공통 디자인·설정 폴더 | `config.toml`(색상·테마 설정). `secrets.toml`은 자동 차단됨 |
+| `app_pages/` | 완성되어 메뉴에 연결되는 웹 화면 파일들 | `home.py`(첫 화면) 등 통합 단계에서 추가 |
+| `common/` | 6명이 같이 쓰는 공통 코드 모음 | `components/`(공통 UI), `services/`(데이터·모델), `utils/`(보조 함수) |
+| `data/sample/` | 테스트용 작은 샘플 데이터 폴더 | GitHub에 올라감 (원본 폴더 `data/raw/`는 자동 차단됨) |
+| `experiments/` | 팀원 6명 개인 실험·분석 폴더 | 아래 개인 폴더 표 참고 (초기 충돌 방지) |
+| `.env.example` | 환경변수 이름만 적어둔 예시 파일 | 복사해서 `.env`를 만들고 실제 키는 `.env`에만 입력 |
+| `.gitignore` | GitHub에 올리지 않을 파일 목록 | `.env`, 원본 CSV/Excel, `.venv`, 캐시 파일 자동 차단 |
+| `AGENTS.md` | AI 도구용 팀 공통 작업 규칙서 | 이슈/브랜치 확인, 푸시 전 승인 등 AI 행동 기준 |
+| `README.md` | 지금 보고 있는 프로젝트 안내서 | GitHub 첫 화면에 표시되는 설명 문서 |
+| `app.py` | Streamlit 실행 시작 파일 | `st.navigation`으로 왼쪽 메뉴와 화면을 연결 |
+| `requirements.txt` | 필요한 파이썬 라이브러리 목록 | `pip install -r requirements.txt`로 6명 환경 통일 |
+
+### 개인 실험 폴더 (`experiments/`)
+
+| 폴더 | 담당 |
+| :--- | :--- |
+| `experiments/01_sangjin` | 나상진 |
+| `experiments/02_wonjun` | 조원준 |
+| `experiments/03_yumin` | 이유민 |
+| `experiments/04_yoonjung` | 최윤정 |
+| `experiments/05_jisu` | 이지수 |
+| `experiments/06_seulgi` | 이슬기 |
 
 ---
 
