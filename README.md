@@ -66,12 +66,14 @@ GitHub 화면에 보이는 모든 폴더와 파일의 역할입니다.
 
 터미널(PowerShell)에 한 줄씩 복사해서 실행합니다.
 
-### ① 저장소 내려받기
+### ① 저장소 내려받기 및 VS Code로 열기
 ```powershell
 git clone https://github.com/sktkdwls94-tech/team8-ecommerce-dss.git
 cd team8-ecommerce-dss
+code .
 ```
-GitHub의 팀 폴더를 내 컴퓨터로 복사하고, 해당 폴더로 이동합니다.
+GitHub의 팀 폴더를 내 컴퓨터로 복사한 뒤, `code .`으로 **VS Code 왼쪽 파일 목록에 바로 엽니다.**  
+*(만약 `code .`이 안 되면 VS Code 왼쪽 위 `File` → `Open Folder...`에서 터미널에 `pwd`로 확인한 `team8-ecommerce-dss` 폴더를 직접 선택하세요.)*
 
 ### ② 가상환경 만들기 및 켜기
 ```powershell
