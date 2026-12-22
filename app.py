@@ -8,12 +8,11 @@ st.set_page_config(
 )
 
 home_page = st.Page("app_pages/home.py", title="홈 (개요)", icon="🏠", default=True)
+board_page = st.Page("app_pages/board.py", title="게시글 조회", icon="📝")
 
 pg = st.navigation(
     {
-        "메인": [home_page],
-        # 기능이 확정되면 아래처럼 팀원/기능별 페이지를 추가하세요.
-        # "분석": [st.Page("app_pages/churn.py", title="이탈 예측", icon="📉")],
+        "메인": [home_page, board_page],
     }
 )
 
